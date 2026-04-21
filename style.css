@@ -1,0 +1,38 @@
+body {
+    background-color: rgba(0, 255, 255, 0.233);
+}
+
+.panel {
+    background-color: rgb(47, 185, 139);
+    padding: 20px;
+    justify-content: center;
+    display: flex;
+    gap: 30px;
+}
+
+.boton {
+    text-decoration: none;
+    color: aliceblue;
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: rgba(0, 204, 255, 0.411);
+    border: 5px;
+}
+
+.boton:hover {
+    background-color: rgba(0, 132, 255, 0.767);
+}
+
+h1 {
+    text-align: center;
+}
+
+
+
+
+footer {
+    background-color: rgb(2, 2, 2);
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
